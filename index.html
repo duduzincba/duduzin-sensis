@@ -1,0 +1,221 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Duduzin Sensis</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #020617, #0f172a, #020617);
+      background-size: 300% 300%;
+      animation: bgMove 8s ease infinite;
+      color: #e5e7eb;
+    }@keyframes bgMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+header {
+  padding: 18px;
+  text-align: center;
+  background: #020617;
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: #22c55e;
+  animation: pulse 2.5s infinite;
+}
+
+@keyframes pulse {
+  0% { text-shadow: 0 0 5px #22c55e; }
+  50% { text-shadow: 0 0 20px #22c55e; }
+  100% { text-shadow: 0 0 5px #22c55e; }
+}
+
+.menu-button {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #22c55e;
+  color: #000;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 16px;
+  font-size: 24px;
+  cursor: pointer;
+  animation: float 2s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+  100% { transform: translateY(0); }
+}
+
+.menu {
+  position: fixed;
+  bottom: 80px;
+  right: 20px;
+  background: #020617;
+  border-radius: 12px;
+  padding: 10px;
+  display: none;
+  box-shadow: 0 0 15px rgba(0,0,0,0.6);
+}
+
+.menu a {
+  display: block;
+  padding: 10px;
+  color: #22c55e;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.menu a:hover {
+  background: #1e293b;
+  border-radius: 8px;
+}
+
+section {
+  padding: 20px;
+}
+
+.card {
+  background: #020617;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 14px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.5);
+  transition: transform 0.4s ease, box-shadow 0.4s ease, opacity 0.6s ease;
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.card.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 25px rgba(34,197,94,0.6);
+}
+
+.copy-btn {
+  margin-top: 10px;
+  padding: 8px;
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  background: #22c55e;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 25px rgba(34,197,94,0.6);
+}
+
+.card h3 {
+  margin: 0 0 10px 0;
+  color: #22c55e;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  color: #9ca3af;
+}
+
+  </style>
+</head>
+<body><header>
+  Duduzin Sensis<br />
+  <span style="font-size:14px;color:#9ca3af">Instagram: <a href="https://instagram.com/duduzin_cba" target="_blank" style="color:#22c55e;text-decoration:none">@duduzin_cba</a></span>
+</header><section id="android">
+  <h2>Sensi para Android</h2>  <div class="card">
+    <h3>Android Fraco (2–3GB RAM)</h3>
+    Geral: 95<br />
+    Red Dot: 90<br />
+    2x Scope: 80<br />
+    4x Scope: 70<br />
+    AWM Scope: 50<div><button class="copy-btn" onclick="copySensi(this)">Copiar sensi</button></div><br />
+    DPI: 420<div><button class="copy-btn" onclick="copySensi(this)">Copiar sensi</button></div>
+  </div>  <div class="card">
+    <h3>Android Intermediário</h3>
+    Geral: 100<br />
+    Red Dot: 95<br />
+    2x Scope: 85<br />
+    4x Scope: 75<br />
+    AWM Scope: 55<div><button class="copy-btn" onclick="copySensi(this)">Copiar sensi</button></div><br />
+    DPI: 480<div><button class="copy-btn" onclick="copySensi(this)">Copiar sensi</button></div>
+  </div>  <div class="card">
+    <h3>Android Forte</h3>
+    Geral: 110<br />
+    Red Dot: 100<br />
+    2x Scope: 90<br />
+    4x Scope: 85<br />
+    AWM Scope: 65<br />
+    DPI: 520<div><button class="copy-btn" onclick="copySensi(this)">Copiar sensi</button></div>
+  </div>
+</section><section id="iphone">
+  <h2>Sensi para iPhone</h2>  <div class="card">
+    <h3>iPhone 7 / 8</h3>
+    Geral: 90<br />
+    Red Dot: 85<br />
+    2x Scope: 75<br />
+    4x Scope: 65<br />
+    AWM Scope: 50
+  </div>  <div class="card">
+    <h3>iPhone X / XR / XS</h3>
+    Geral: 95<br />
+    Red Dot: 90<br />
+    2x Scope: 80<br />
+    4x Scope: 70<br />
+    AWM Scope: 55
+  </div>  <div class="card">
+    <h3>iPhone 11 / 12 / 13 / 14</h3>
+    Geral: 105<br />
+    Red Dot: 95<br />
+    2x Scope: 85<br />
+    4x Scope: 75<br />
+    AWM Scope: 60<div><button class="copy-btn" onclick="copySensi(this)">Copiar sensi</button></div>
+  </div>
+</section><button class="menu-button" onclick="toggleMenu()">≡</button>
+
+<div class="menu" id="menu">
+  <a href="#android">Sensi para Android</a>
+  <a href="#iphone">Sensi para iPhones</a>
+</div><footer>
+  Site criado para jogadores de Free Fire • Grátis
+</footer><script>
+  function toggleMenu() {
+    const menu = document.getElementById('menu');
+    menu.style.display = menu.style.display === 'block' ? 'none' : 'block';
+  }
+
+  function copySensi(btn) {
+    const text = btn.parentElement.parentElement.innerText.replace('Copiar sensi','');
+    navigator.clipboard.writeText(text);
+    btn.innerText = 'Copiado!';
+    setTimeout(() => btn.innerText = 'Copiar sensi', 1500);
+  }
+
+  const cards = document.querySelectorAll('.card');
+  window.addEventListener('scroll', () => {
+    cards.forEach(card => {
+      const top = card.getBoundingClientRect().top;
+      if (top < window.innerHeight - 50) {
+        card.classList.add('show');
+      }
+    });
+  });
+
+  cards.forEach(card => card.classList.add('show'));
+</script></body>
+</html>
